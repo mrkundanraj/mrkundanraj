@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Kundan Kumar 👋
 
-<!--
-**mrkundanraj/mrkundanraj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | Data Quality Intern @ MindForce Research | B.Tech CSE '27
 
-Here are some ideas to get you started:
+I work with survey data every day — checking questionnaires, respondent data and Excel files to make sure the data is clean before analysis. Now I am moving from Data Quality to Data Analysis and Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- Python (Pandas, NumPy)
+- SQL
+- Microsoft Excel
+- Power BI
+- IBM SPSS Statistics
+- Data Cleaning, Data Quality Checks, Data Visualization
+
+## Experience
+- Data Quality Intern, MindForce Research (Aug 2026 – Present) — survey question analysis and data quality checks in Excel and SPSS
+- Data Analytics Intern, Magenoto Software (Jun – Aug 2025) — cleaned datasets with Python and Pandas, prepared summary reports and visualizations
+
+## Featured project
+- Student Data Monitor Dashboard — web-based dashboard for student data and attendance tracking
+
+## Connect with me
+- LinkedIn: https://www.linkedin.com/in/mrkundanraj
+- Portfolio: https://mrkundanraj.github.io
+- Location: Delhi, India
